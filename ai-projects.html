@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI and Machine Learning projects by Mokhtari Anes Abderrahmane - AI Master's Student at Ibn Khaldoun Tiaret University">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI Projects | Mokhtari Anes Abderrahmane">
+    <meta property="og:description" content="Machine Learning and AI projects: SVR medical insurance cost prediction, Mujeeb AI and more.">
+    <meta property="og:image" content="ingm/svr-residual-plots.png">
+
+    <link rel="icon" type="image/png" href="ingm/Copilot_20250710_144903.png">
+    <link rel="stylesheet" href="sc.css">
+    <title>AI Projects | Mokhtari Anes Abderrahmane</title>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <img src="ingm/Copilot_20250710_144903.png" alt="Mokhtari Anes Abderrahmane Logo" width="94" height="72">
+            <p class="brand-title">MOKHTARI ANES ABDERRAHMANE</p>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="ai-projects.html" aria-current="page">AI Projects</a>
+                <a href="https://www.linkedin.com/in/mokhtari-anes-abderrahmane-6282872a9/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/ANES21" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:anesmokhtar88@gmail.com">Email</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Intro -->
+        <section class="hero-container">
+            <div class="bio">
+                <h1>AI &amp; Machine Learning Projects</h1>
+                <p>Mini-projects and applications built during my AI Master's at Ibn Khaldoun Tiaret University.</p>
+                <p>Python • Scikit-Learn • Pandas • NumPy • Matplotlib • Groq API</p>
+            </div>
+        </section>
+
+        <!-- Tech Stack Icons -->
+        <section class="tech-stack" aria-label="AI tools">
+            <img class="lang-icon" src="iicon laneg/python.png" alt="Python" width="48" height="48" loading="lazy">
+            <img class="lang-icon" src="iicon laneg/NumPy.png" alt="NumPy" width="48" height="48" loading="lazy">
+            <img class="lang-icon" src="iicon laneg/scipi.png" alt="SciPy" width="48" height="48" loading="lazy">
+            <img class="lang-icon" src="iicon laneg/MATPLOTLIB.png" alt="Matplotlib" width="48" height="48" loading="lazy">
+        </section>
+
+        <section class="projects-section">
+            <h2 class="section-title">AI Projects</h2>
+            <div class="projects-container">
+
+                <!-- AI Project 1: SVR Medical Insurance -->
+                <article class="project-card ltr" lang="en" dir="ltr">
+                    <h3>Medical Insurance Charges Prediction with SVR 🏥📈</h3>
+                    <p>A Machine Learning mini-project that predicts medical insurance charges using Support Vector Regression (SVR) on the <code>insurance.csv</code> dataset (1,338 rows, 7 columns).</p>
+
+                    <h4>💡 Key Highlights:</h4>
+                    <ul>
+                        <li>Split the data into 80% train and 20% test (<code>random_state=42</code>), then applied one-hot encoding (<code>pd.get_dummies(..., drop_first=True)</code>) after the split to prevent data leakage.</li>
+                        <li>Scaled the features and the target values with <code>StandardScaler</code> before fitting the model.</li>
+                        <li>Trained <code>SVR(kernel='rbf', C=100, gamma=0.1, epsilon=0.1)</code>.</li>
+                        <li>Evaluated on the test set: MAE = 2617.75 and R² Score = 0.85, with an actual vs. predicted charges plot.</li>
+                    </ul>
+
+                    <h4>📊 Results:</h4>
+                    <div class="metrics" style="display:flex; gap:12px; flex-wrap:wrap; margin:8px 0 16px;">
+                        <span style="background:#0f172a; border:1px solid #334155; border-radius:8px; padding:8px 16px; color:#cbd5e1;">MAE <strong style="color:#38bdf8;">2617.75</strong></span>
+                        <span style="background:#0f172a; border:1px solid #334155; border-radius:8px; padding:8px 16px; color:#cbd5e1;">R² Score <strong style="color:#38bdf8;">0.85</strong></span>
+                        <span style="background:#0f172a; border:1px solid #334155; border-radius:8px; padding:8px 16px; color:#cbd5e1;">Dataset <strong style="color:#38bdf8;">1,338 × 7</strong></span>
+                    </div>
+
+                    <a href="ingm/svr-residual-plots.png" target="_blank" rel="noopener noreferrer">
+                        <img src="ingm/svr-residual-plots.png" alt="Residuals distribution histogram and residuals vs. predicted charges scatter plot for the SVR model" width="802" height="316" loading="lazy" style="max-width:100%; height:auto; border-radius:8px; border:1px solid #334155;">
+                    </a>
+
+                    <h4>🛠️ Tech Stack:</h4>
+                    <p class="tech-details">Python, Scikit-Learn (SVR, StandardScaler), Pandas, NumPy, Matplotlib, Jupyter Notebook</p>
+
+                    <div class="project-links">
+                        <a href="https://github.com/ANES21/insurance-svr-prediction" target="_blank" rel="noopener noreferrer" class="btn">Notebook &amp; Code on GitHub</a>
+                    </div>
+                    </article>
+
+            
+
+    
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <p>© 2026 Mokhtari Anes Abderrahmane. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
